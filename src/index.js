@@ -29,7 +29,6 @@ const imageCarousee = imageCarousel(
 
   {
     autoScroll: false,
-    scrollDots: true,
     scrollArrows: true,
     scrollArrowColor: "#7c7c7cff",
   }
