@@ -16,9 +16,9 @@ export function imageCarousel(
     carouselContainer.append(imageElements);
   }
   const parentContainer = document.getElementById(parentContainerID);
-  const scrollControllerContainer = document.createElement("div");
-  scrollControllerContainer.classList.add("ScrollControllerContainer");
-  parentContainer.prepend(scrollControllerContainer);
+  const arrowContainer = document.createElement("div");
+  arrowContainer.classList.add("ArrowContainer");
+  parentContainer.prepend(arrowContainer);
   parentContainer.prepend(carouselContainer);
 
   //Funktion zum scrollen
@@ -86,8 +86,8 @@ export function imageCarousel(
         <circle class="st0" cx="16" cy="16" r="13"/>
         <polyline class="st0" points="18,21 13,16 18,11 "/>
         </svg>`;
-    scrollControllerContainer.insertAdjacentHTML("afterbegin", arrowRightSVG);
-    scrollControllerContainer.insertAdjacentHTML("afterbegin", arrowLeftSVG);
+    arrowContainer.insertAdjacentHTML("afterbegin", arrowRightSVG);
+    arrowContainer.insertAdjacentHTML("afterbegin", arrowLeftSVG);
 
     const arrowRight = document.getElementById("arrow_Right");
     arrowRight.addEventListener("click", () => {

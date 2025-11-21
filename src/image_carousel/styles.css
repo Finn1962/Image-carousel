@@ -22,7 +22,7 @@ body {
   user-select: none;
 }
 
-.ScrollControllerContainer {
+.ArrowContainer {
   width: 100%;
   position: fixed;
   display: grid;
